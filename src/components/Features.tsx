@@ -4,7 +4,6 @@ import videoimage from "../assets/videoimage.jpg";
 const Features = () => {
   return (
     <section className="py-60 flex flex-col text-white px-10 md:px-20  lg:px-40 gap-y-6">
-      {/* <div className="w-full h-full"> */}
         <p className="text-[#56AE02] font-semibold">(Main Features)</p>
 
         <p className="text-4xl font-bold">
@@ -36,7 +35,6 @@ const Features = () => {
             ))}
           </div>
         </div>
-      {/* </div> */}
     </section>
   );
 };

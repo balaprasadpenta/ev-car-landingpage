@@ -6,8 +6,7 @@ import { BsTools } from "react-icons/bs";
 import buildingservices from "../assets/buildingservices.png";
 import acservices from "../assets/acservices.png";
 import homeservices from "../assets/homechargingservices.png";
-import dcservices from '../assets/dcchargingservices.png'
-
+import dcservices from "../assets/dcchargingservices.png";
 
 export const NavItems = [
   {
@@ -41,91 +40,97 @@ export const userImages = [
 export const stats = [
   {
     heading: "7.5M+",
-    text: "Charging Station Initiated"
-  }, 
-   {
+    text: "Charging Station Initiated",
+  },
+  {
     heading: "12k+",
-    text: "Charging Station In Network"
-  }, 
+    text: "Charging Station In Network",
+  },
   {
     heading: "80%+",
-    text: "Eco Friendly Charging Stations"
-  }, 
+    text: "Eco Friendly Charging Stations",
+  },
   {
     heading: "123+",
-    text: "Charging Stations In This Region"
+    text: "Charging Stations In This Region",
   },
-]
+];
 
 export const services = [
   {
-    symbol: FiTool, 
+    symbol: FiTool,
     heading1: "Warranty ",
-    heading2: "Extensions" ,
-    text: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?'
-  }, 
-   {
-    symbol: BsTools, 
-    heading1: "Spare Parts", 
+    heading2: "Extensions",
+    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?",
+  },
+  {
+    symbol: BsTools,
+    heading1: "Spare Parts",
     heading2: "Management",
-    text: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?'
-  }, 
-]
+    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?",
+  },
+];
 
 export const services2 = [
   {
-    src: buildingservices, 
+    src: buildingservices,
     alt: "uildingservices",
     heading: "Building Services",
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?"
-  }, 
-   {
-    src: acservices, 
-     alt : "acservices",
+    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?",
+  },
+  {
+    src: acservices,
+    alt: "acservices",
     heading: "AC Charging Services",
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?"
-  }, 
-   {
-    src: homeservices, 
-     alt: "homeservices",
+    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?",
+  },
+  {
+    src: homeservices,
+    alt: "homeservices",
     heading: "Home Charging",
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?"
-  }, 
-   {
-    src: dcservices, 
-     alt:"dcservices",
+    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?",
+  },
+  {
+    src: dcservices,
+    alt: "dcservices",
     heading: "DC Charging Services",
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?"
-  }, 
-]
+    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, veritatis?",
+  },
+];
 
 export const features = [
   {
     header: "Technology",
     heading: "Smart Technology",
-    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam, repellendus."
-  }, 
+    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam, repellendus.",
+  },
   {
     header: "Connectivity",
     heading: "Smart Connectivity",
-    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam, repellendus."
-  }
-]
+    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam, repellendus.",
+  },
+];
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+export const testimonials = [
+  {
+    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam, repellendus.",
+    src: user1image,
+    alt: "user1 image",
+    name: "John Mark",
+    designation: "Marketer",
+  },
+  {
+    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam, repellendus.",
+    src: user2image,
+    alt: "user2 image",
+    name: "Alpex Markus",
+    designation: "SEO specialist",
+  },
+  {
+    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam, repellendus.",
+    src: user3image,
+    alt: "user3 image",
+    name: "Nishi salunke",
+    designation: "HR Manager",
+  },
+];
