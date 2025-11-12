@@ -1,4 +1,4 @@
-import { create } from 'zustand';
+import { create } from "zustand";
 
 interface MenuStore {
   openMenubar: boolean;
@@ -9,17 +9,14 @@ interface MenuStore {
 }
 
 export const useMenuStore = create<MenuStore>((set) => ({
-    openMenubar : false, 
-    isMobile : false,
-    setOpenMenubar: (open) => set({openMenubar: open}),
-    toggleMenubar: () => set((state) => ({openMenubar: !state.openMenubar})),
-    setIsMobile : (isMobile) => {
-        set ({isMobile: isMobile});
-        if(!isMobile){
-            set({openMenubar: false})
-        }
-    },
-    
-}))
-    
-
+  openMenubar: false,
+  isMobile: false,
+  setOpenMenubar: (open) => set({ openMenubar: open }),
+  toggleMenubar: () => set((state) => ({ openMenubar: !state.openMenubar })),
+  setIsMobile: (isMobile) => {
+    set({ isMobile: isMobile });
+    if (!isMobile) {
+      set({ openMenubar: false });
+    }
+  },
+}));
